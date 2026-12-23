@@ -1,0 +1,8 @@
+{
+  "sites": ["https://www.apple.com", "https://www.wikipedia.org", "https://www.example.com"],
+  "webhook_url": "PASTE-YOUR-WEBHOOK-URL-HERE",
+  "interval_seconds": 300,
+  "fails_before_alert": 2,
+  "timeout_seconds": 10,
+  "log_file": "site_monitor.log"
+}
